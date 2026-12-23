@@ -1,0 +1,42 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Zone scolaire",
+        "description": "Choisissez la zone dont vous voulez suivre le calendrier des vacances.",
+        "data": {
+          "zone": "Zone"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre l'API data.education.gouv.fr ou de lire le calendrier."
+    },
+    "abort": {
+      "already_configured": "Cette zone est déjà configurée."
+    }
+  },
+  "entity": {
+    "button": {
+      "restaurer_precedent": {
+        "name": "Restaurer le calendrier précédent"
+      },
+      "reprendre_mises_a_jour": {
+        "name": "Reprendre les mises à jour"
+      }
+    },
+    "binary_sensor": {
+      "en_vacances": {
+        "name": "En vacances"
+      }
+    },
+    "sensor": {
+      "prochaines_vacances": {
+        "name": "Prochaines vacances"
+      },
+      "jours_avant_vacances": {
+        "name": "Jours avant les prochaines vacances"
+      }
+    }
+  }
+}
